@@ -1,1 +1,1 @@
-Computer Engineering freshman at Bilkent University.
+Computer Engineering sophomore at Bilkent University.
